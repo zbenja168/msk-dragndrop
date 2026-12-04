@@ -2,7 +2,7 @@
    Do not edit by hand: change courses.json and re-run the sync. */
 window.AT_SITE = {
  "course": "Skin & MSK",
- "title": "Skin & MSK Games",
+ "title": "Skin & MSK Study Games",
  "kind": "game",
  "accent": "#84cc16",
  "onAccent": "#0f172a",
@@ -13,7 +13,7 @@ window.AT_SITE = {
    "current": false
   },
   {
-   "label": "Games",
+   "label": "Study Games",
    "url": "https://zbenja168.github.io/msk-dragndrop/",
    "current": true
   },
@@ -30,6 +30,11 @@ window.AT_SITE = {
   {
    "label": "Practical",
    "url": "https://zbenja168.github.io/msk-practical/",
+   "current": false
+  },
+  {
+   "label": "Skin & MSK Brick Buzz",
+   "url": "https://zbenja168.github.io/BuzzCards/?c=msk",
    "current": false
   }
  ],
