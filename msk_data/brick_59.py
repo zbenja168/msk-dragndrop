@@ -4,7 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "neutrophilic_and_panniculitis",
-            "images": {"Pyoderma gangrenosum": "pic_img/msk-59-001.jpg", "Sweet syndrome": "pic_img/msk-59-004.jpg", "Erythema nodosum": "pic_img/msk-59-007.jpg"},
+            "images": {"Pyoderma gangrenosum": "pic_img/msk-59-001.jpg", "Sweet syndrome": "pic_img/msk-59-004.jpg", "Erythema nodosum": "pic_img/msk-59-007.jpg", "Calciphylaxis": "pic_img/msk-59-010.jpg"},
             "title": "Neutrophilic Dermatoses and Panniculitis",
             "subtitle": "Match each disease to its lesions, setting, internal associations and treatment",
             "categories": ["Lesions", "Where or when", "Internal associations", "Treatment"],
