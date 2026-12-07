@@ -40,7 +40,8 @@ WEEKS = [
     ("Week 4", "Arthritis", range(32, 36)),
     ("Week 5", "Skin Structure, Pigment, Fungi & Skin Tumors", range(36, 46)),
     ("Week 6", "Inflammatory, Autoimmune & Adnexal Skin Disease", range(46, 56)),
-    ("Weeks 5-6", "High-Yield Drug Review", range(56, 57)),
+    ("Weeks 5-6", "High-Yield Drug Review", range(98, 99)),
+    ("Week 7", "Skin Infections & Internal Disease", range(56, 60)),
 ]
 
 
@@ -59,7 +60,8 @@ ICONS = ["🩸", "🧬", "⚗️", "🔬", "🧪", "💊", "🩺", "⚡"]
 def load_bricks():
     """Import all brick_NN.py files in number order, then the cross-brick synthesis at the end."""
     bricks = []
-    for i in range(1, 57):  # 56 = cross-lecture High-Yield Drugs review (Weeks 5-6)
+    # 98 = cross-lecture High-Yield Drugs review (Weeks 5-6), kept before Week 7 so game file numbers stay stable
+    for i in list(range(1, 56)) + [98] + list(range(56, 60)):
         path = os.path.join(DATA_DIR, f"brick_{i:02d}.py")
         if not os.path.exists(path):
             print(f"  WARNING: missing {path}")
