@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "infections_by_skin_level",
+            "images": {"Impetigo": "pic_img/fig-56-01.jpg", "Erysipelas": "pic_img/fig-56-11.jpg", "Cellulitis": "pic_img/fig-56-14.jpg", "Abscess": "pic_img/fig-56-16.jpg", "Necrotizing fasciitis": "pic_img/fig-56-23.jpg", "Gas gangrene": "pic_img/fig-56-24.jpg"},
             "title": "Skin Infections by Level",
             "subtitle": "Match each infection to its skin level, usual organism and treatment",
             "categories": ["Skin level", "Usual organism", "Treatment"],
@@ -42,6 +43,7 @@ BRICK = {
         },
         {
             "slug": "erysipelas_cellulitis_nf_gangrene",
+            "images": {"Erysipelas": "pic_img/fig-56-11.jpg", "Cellulitis": "pic_img/fig-56-14.jpg", "Necrotizing fasciitis": "pic_img/fig-56-23.jpg", "Gas gangrene": "pic_img/fig-56-24.jpg"},
             "title": "Erysipelas vs Cellulitis vs Necrotizing Infections",
             "subtitle": "Match each infection to its border, usual site and hallmark finding",
             "categories": ["Border or edge", "Setting or site", "Hallmark finding"],
@@ -70,7 +72,7 @@ BRICK = {
         },
         {
             "slug": "toxin_and_follicle_infections",
-            "images": {"Erythrasma": "pic_img/msk-56-026.jpg", "Scalded skin syndrome": "pic_img/msk-56-028.jpg", "Cutaneous anthrax": "pic_img/msk-56-027.jpg"},
+            "images": {"Erythrasma": "pic_img/msk-56-026.jpg", "Scalded skin syndrome": "pic_img/msk-56-028.jpg", "Cutaneous anthrax": "pic_img/msk-56-027.jpg", "Hot tub folliculitis": "pic_img/fig-56-09.jpg", "Scarlet fever": "pic_img/fig-56-05.jpg"},
             "title": "Folliculitis, Toxins and Look-Alikes",
             "subtitle": "Match each condition to its organism, classic clue and treatment",
             "categories": ["Organism", "Classic clue", "Treatment"],
@@ -109,7 +111,7 @@ BRICK = {
         },
         {
             "slug": "syphilis_and_imitators",
-            "images": {"Secondary syphilis": "pic_img/msk-56-029.jpg", "Lepromatous leprosy": "pic_img/msk-56-030.jpg"},
+            "images": {"Secondary syphilis": "pic_img/msk-56-029.jpg", "Lepromatous leprosy": "pic_img/msk-56-030.jpg", "Tuberculoid leprosy": "pic_img/fig-56-36.jpg"},
             "title": "Syphilis Stages and Imitators",
             "subtitle": "Match each entity to its timing, lesions and a key feature",
             "categories": ["Timing or host", "Skin or mucosal lesions", "Key feature"],

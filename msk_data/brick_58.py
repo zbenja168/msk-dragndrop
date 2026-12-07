@@ -4,7 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "hsv_presentations",
-            "images": {"Eczema herpeticum": "pic_img/msk-58-026.jpg", "Herpetic whitlow": "pic_img/msk-58-027.jpg", "Erythema multiforme": "pic_img/msk-58-028.jpg"},
+            "images": {"Eczema herpeticum": "pic_img/msk-58-026.jpg", "Herpetic whitlow": "pic_img/msk-58-027.jpg", "Erythema multiforme": "pic_img/msk-58-028.jpg", "Herpes gladiatorum": "pic_img/fig-58-10.jpg", "Herpes keratitis": "pic_img/fig-58-13.jpg"},
             "title": "Unique HSV Presentations",
             "subtitle": "Match each HSV presentation to its setting, key finding and management point",
             "categories": ["Setting or exposure", "Key finding", "Management point"],
@@ -43,7 +43,7 @@ BRICK = {
         },
         {
             "slug": "chickenpox_vs_shingles",
-            "images": {"Chickenpox (primary VZV)": "pic_img/msk-58-029.jpg", "Shingles (herpes zoster)": "pic_img/msk-58-030.jpg"},
+            "images": {"Chickenpox (primary VZV)": "pic_img/msk-58-029.jpg", "Shingles (herpes zoster)": "pic_img/msk-58-030.jpg", "Disseminated herpes zoster": "pic_img/fig-58-24.jpg"},
             "title": "Chickenpox vs Shingles",
             "subtitle": "Compare primary VZV infection with its reactivation",
             "categories": ["Who gets it", "Rash pattern", "Main symptom", "Key fact"],
@@ -76,6 +76,7 @@ BRICK = {
         },
         {
             "slug": "vzv_complications",
+            "images": {"Ophthalmic zoster": "pic_img/fig-58-26.jpg", "Ramsay-Hunt syndrome": "pic_img/fig-58-22.jpg"},
             "title": "VZV Complications",
             "subtitle": "Match each VZV complication to its cause, hallmark and key management",
             "categories": ["Cause or site", "Hallmark", "Key management"],

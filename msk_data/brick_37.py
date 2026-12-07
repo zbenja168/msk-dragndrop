@@ -4,7 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "primary_lesions",
-            "images": {"Wheal": "pic_img/msk-37-028.jpg", "Bulla": "pic_img/msk-37-029.jpg"},
+            "images": {"Wheal": "pic_img/msk-37-028.jpg", "Bulla": "pic_img/msk-37-029.jpg", "Plaque": "pic_img/fig-37-19.jpg", "Papule": "pic_img/fig-37-21.jpg", "Cyst": "pic_img/fig-37-23.jpg", "Pustule": "pic_img/fig-37-26.jpg"},
             "title": "Primary Skin Lesions",
             "subtitle": "Match each primary lesion to its morphology, size and lecture example",
             "categories": ["Morphology", "Size", "Lecture example"],
@@ -43,7 +43,7 @@ BRICK = {
         },
         {
             "slug": "secondary_lesions",
-            "images": {"Lichenification": "pic_img/msk-37-030.jpg", "Excoriation": "pic_img/msk-49-029.jpg"},
+            "images": {"Lichenification": "pic_img/msk-37-030.jpg", "Excoriation": "pic_img/msk-49-029.jpg", "Crust": "pic_img/fig-37-28.jpg", "Erosion": "pic_img/fig-37-30.jpg", "Ulcer": "pic_img/fig-37-31.jpg"},
             "title": "Secondary Skin Lesions",
             "subtitle": "Match each secondary change to its definition, key feature and lecture example",
             "categories": ["Definition", "Key feature", "Lecture example"],
@@ -82,7 +82,7 @@ BRICK = {
         },
         {
             "slug": "arrangement_terms",
-            "images": {"Annular": "pic_img/msk-37-031.jpg", "Grouped": "pic_img/msk-37-032.jpg"},
+            "images": {"Annular": "pic_img/msk-37-031.jpg", "Grouped": "pic_img/msk-37-032.jpg", "Dermatomal": "pic_img/fig-37-44.jpg", "Serpiginous": "pic_img/fig-37-47.jpg", "Targetoid": "pic_img/fig-37-48.jpg", "Blaschkolinear": "pic_img/fig-37-46.jpg"},
             "title": "Arrangement (Configuration)",
             "subtitle": "Match each arrangement term to its pattern and lecture example",
             "categories": ["Pattern on the skin", "Lecture example"],
@@ -115,6 +115,7 @@ BRICK = {
         },
         {
             "slug": "distribution_terms",
+            "images": {"Follicular": "pic_img/fig-37-54.jpg", "Mucosal": "pic_img/fig-37-56.jpg", "Photodistributed": "pic_img/fig-37-57.jpg", "Acral": "pic_img/fig-37-58.jpg", "Disseminated (generalized)": "pic_img/fig-37-53.jpg"},
             "title": "Distribution of Skin Lesions",
             "subtitle": "Match each distribution term to where lesions occur and its lecture example",
             "categories": ["Where the lesions are", "Lecture example"],

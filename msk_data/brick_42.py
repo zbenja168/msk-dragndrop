@@ -32,7 +32,7 @@ BRICK = {
         },
         {
             "slug": "bcc_subtypes",
-            "images": {"Nodular BCC": "pic_img/msk-42-032.jpg"},
+            "images": {"Nodular BCC": "pic_img/msk-42-032.jpg", "Superficial BCC": "pic_img/fig-42-06.jpg", "Morpheaform BCC": "pic_img/fig-42-07.jpg", "Pigmented BCC": "pic_img/fig-42-08.jpg", "Advanced BCC": "pic_img/fig-42-09.jpg"},
             "title": "Basal Cell Carcinoma Subtypes",
             "subtitle": "Match each BCC subtype to its appearance and a distinguishing point",
             "categories": ["Appearance", "Distinguishing point"],
@@ -90,6 +90,7 @@ BRICK = {
         },
         {
             "slug": "risk_syndromes",
+            "images": {"Gorlin syndrome": "pic_img/fig-42-13.jpg", "Xeroderma pigmentosum": "pic_img/fig-42-33.jpg", "Leukoplakia": "pic_img/fig-42-25.jpg"},
             "title": "Skin Cancer Risk Conditions",
             "subtitle": "Match each condition to its mechanism and the cancer it predisposes to",
             "categories": ["Mechanism or feature", "Cancer link"],

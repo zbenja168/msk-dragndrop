@@ -37,7 +37,7 @@ BRICK = {
         },
         {
             "slug": "endocrine_lipid_skin",
-            "images": {"Necrobiosis lipoidica": "pic_img/msk-59-012.jpg", "Eruptive xanthomas": "pic_img/msk-59-014.jpg"},
+            "images": {"Necrobiosis lipoidica": "pic_img/msk-59-012.jpg", "Eruptive xanthomas": "pic_img/msk-59-014.jpg", "Tuberous and tendinous xanthomas": "pic_img/fig-59-11.jpg", "Xanthelasma": "pic_img/fig-59-12.jpg", "Pretibial myxedema": "pic_img/fig-59-13.jpg"},
             "title": "Endocrine and Lipid Skin Signs",
             "subtitle": "Match each lesion to its look, site, associated disorder and management",
             "categories": ["Appearance", "Site", "Associated disorder", "Management"],
@@ -76,6 +76,7 @@ BRICK = {
         },
         {
             "slug": "pregnancy_and_cancer_therapy",
+            "images": {"PUPPP": "pic_img/fig-59-14.jpg", "Pemphigoid gestationis": "pic_img/fig-59-15.jpg", "Acute GVHD": "pic_img/fig-59-21.jpg", "Chronic GVHD": "pic_img/fig-59-22.jpg", "Chronic radiation dermatitis": "pic_img/fig-59-25.jpg"},
             "title": "Pregnancy and Cancer-Therapy Rashes",
             "subtitle": "Match each condition to its timing, skin findings, key risk and treatment",
             "categories": ["Timing", "Skin findings", "Key risk or clue", "Treatment"],
@@ -120,7 +121,7 @@ BRICK = {
         },
         {
             "slug": "hemorrhagic_lesions",
-            "images": {"Retiform purpura": "pic_img/msk-59-031.jpg"},
+            "images": {"Retiform purpura": "pic_img/msk-59-031.jpg", "Petechiae": "pic_img/fig-37-61.jpg", "Round purpura": "pic_img/fig-59-29.jpg", "Ecchymosis": "pic_img/fig-37-63.jpg"},
             "title": "Hemorrhagic Lesions by Size and Shape",
             "subtitle": "Match each hemorrhagic lesion to its size, mechanism and example causes",
             "categories": ["Size or shape", "Mechanism", "Example causes"],

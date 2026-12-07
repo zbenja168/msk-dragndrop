@@ -32,6 +32,7 @@ BRICK = {
         },
         {
             "slug": "muscles_of_mastication",
+            "images": {"Masseter": "pic_img/fig-45-06.jpg"},
             "title": "Muscles of Mastication",
             "subtitle": "Match each V3-supplied chewing muscle to its attachments and action on the mandible",
             "categories": ["Attachments", "Action on the mandible"],

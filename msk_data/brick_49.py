@@ -4,7 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "wheal_lookalikes",
-            "images": {"Urticarial wheal": "pic_img/msk-49-025.jpg", "Angioedema": "pic_img/msk-49-026.jpg"},
+            "images": {"Urticarial wheal": "pic_img/msk-49-025.jpg", "Angioedema": "pic_img/msk-49-026.jpg", "Urticarial vasculitis": "pic_img/fig-49-10.jpg", "Dermatographism": "pic_img/fig-49-11.jpg"},
             "title": "Wheals and Their Look-Alikes",
             "subtitle": "Match each entity to its presentation, time course and key point",
             "categories": ["Presentation", "Time course", "Key point"],

@@ -38,6 +38,7 @@ BRICK = {
         },
         {
             "slug": "skin_sensory_receptors",
+            "images": {"Merkel disc": "pic_img/fig-36-03.jpg"},
             "title": "Sensory Receptors of the Skin",
             "subtitle": "Match each receptor to its location, adaptation and sensation",
             "categories": ["Location", "Adaptation", "Sensation"],
@@ -66,7 +67,7 @@ BRICK = {
         },
         {
             "slug": "skin_adnexa",
-            "images": {"Apocrine sweat gland": "pic_img/msk-36-033.jpg"},
+            "images": {"Apocrine sweat gland": "pic_img/msk-36-033.jpg", "Sebaceous gland": "pic_img/fig-36-07.jpg", "Eccrine sweat gland": "pic_img/fig-36-08.jpg"},
             "title": "Glands and Adnexa of the Skin",
             "subtitle": "Match each adnexal structure to its output, location, connection and role",
             "categories": ["Output or mechanism", "Where found", "Opens into or attaches to", "Main role"],
@@ -99,6 +100,7 @@ BRICK = {
         },
         {
             "slug": "skin_immune_cells",
+            "images": {"Langerhans cell": "pic_img/fig-36-04.jpg", "Keratinocyte": "pic_img/fig-36-02.jpg"},
             "title": "Immune Cells of the Skin",
             "subtitle": "Match each skin immune cell to where it lives, how it is identified and its role",
             "categories": ["Usual location", "Identifying feature", "Main role"],

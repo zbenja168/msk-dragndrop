@@ -28,7 +28,7 @@ BRICK = {
         },
         {
             "slug": "warts_and_molluscum",
-            "images": {"Molluscum contagiosum": "pic_img/msk-57-010.jpg"},
+            "images": {"Molluscum contagiosum": "pic_img/msk-57-010.jpg", "Verruca vulgaris": "pic_img/fig-57-01.jpg", "Verruca plantaris": "pic_img/fig-57-04.jpg", "Verruca plana": "pic_img/fig-57-05.jpg"},
             "title": "Warts vs Molluscum",
             "subtitle": "Match each lesion to its common name, cause and key feature",
             "categories": ["Common name", "Cause", "Key feature"],
@@ -62,7 +62,7 @@ BRICK = {
         },
         {
             "slug": "no_vaccine_exanthems",
-            "images": {"Erythema infectiosum": "pic_img/msk-57-016.jpg"},
+            "images": {"Erythema infectiosum": "pic_img/msk-57-016.jpg", "Hand-foot-mouth disease": "pic_img/fig-57-19.jpg", "Roseola": "pic_img/fig-57-24.jpg", "Nonspecific viral exanthem": "pic_img/fig-57-15.jpg"},
             "title": "Childhood Exanthems Without a Vaccine",
             "subtitle": "Match each illness to its cause, typical patient, rash and complication",
             "categories": ["Cause", "Typical patient", "Rash", "Complication"],
@@ -95,7 +95,7 @@ BRICK = {
         },
         {
             "slug": "vaccine_preventable",
-            "images": {"Measles": "pic_img/msk-57-026.jpg", "Mpox": "pic_img/msk-57-031.jpg"},
+            "images": {"Measles": "pic_img/msk-57-026.jpg", "Mpox": "pic_img/msk-57-031.jpg", "Rubella": "pic_img/fig-57-30.jpg"},
             "title": "Vaccine-Preventable Viral Skin Disease",
             "subtitle": "Match each illness to its contagion, clue, timing and serious complication",
             "categories": ["Contagion", "Clue", "Timing", "Serious complication"],
