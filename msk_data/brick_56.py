@@ -70,6 +70,7 @@ BRICK = {
         },
         {
             "slug": "toxin_and_follicle_infections",
+            "images": {"Erythrasma": "pic_img/msk-56-026.jpg", "Scalded skin syndrome": "pic_img/msk-56-028.jpg", "Cutaneous anthrax": "pic_img/msk-56-027.jpg"},
             "title": "Folliculitis, Toxins and Look-Alikes",
             "subtitle": "Match each condition to its organism, classic clue and treatment",
             "categories": ["Organism", "Classic clue", "Treatment"],
@@ -108,6 +109,7 @@ BRICK = {
         },
         {
             "slug": "syphilis_and_imitators",
+            "images": {"Secondary syphilis": "pic_img/msk-56-029.jpg", "Lepromatous leprosy": "pic_img/msk-56-030.jpg"},
             "title": "Syphilis Stages and Imitators",
             "subtitle": "Match each entity to its timing, lesions and a key feature",
             "categories": ["Timing or host", "Skin or mucosal lesions", "Key feature"],

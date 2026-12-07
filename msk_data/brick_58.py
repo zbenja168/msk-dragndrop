@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "hsv_presentations",
+            "images": {"Eczema herpeticum": "pic_img/msk-58-026.jpg", "Herpetic whitlow": "pic_img/msk-58-027.jpg", "Erythema multiforme": "pic_img/msk-58-028.jpg"},
             "title": "Unique HSV Presentations",
             "subtitle": "Match each HSV presentation to its setting, key finding and management point",
             "categories": ["Setting or exposure", "Key finding", "Management point"],
@@ -42,6 +43,7 @@ BRICK = {
         },
         {
             "slug": "chickenpox_vs_shingles",
+            "images": {"Chickenpox (primary VZV)": "pic_img/msk-58-029.jpg", "Shingles (herpes zoster)": "pic_img/msk-58-030.jpg"},
             "title": "Chickenpox vs Shingles",
             "subtitle": "Compare primary VZV infection with its reactivation",
             "categories": ["Who gets it", "Rash pattern", "Main symptom", "Key fact"],

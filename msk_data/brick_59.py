@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "neutrophilic_and_panniculitis",
+            "images": {"Pyoderma gangrenosum": "pic_img/msk-59-001.jpg", "Sweet syndrome": "pic_img/msk-59-004.jpg", "Erythema nodosum": "pic_img/msk-59-007.jpg"},
             "title": "Neutrophilic Dermatoses and Panniculitis",
             "subtitle": "Match each disease to its lesions, setting, internal associations and treatment",
             "categories": ["Lesions", "Where or when", "Internal associations", "Treatment"],
@@ -36,6 +37,7 @@ BRICK = {
         },
         {
             "slug": "endocrine_lipid_skin",
+            "images": {"Necrobiosis lipoidica": "pic_img/msk-59-012.jpg", "Eruptive xanthomas": "pic_img/msk-59-014.jpg"},
             "title": "Endocrine and Lipid Skin Signs",
             "subtitle": "Match each lesion to its look, site, associated disorder and management",
             "categories": ["Appearance", "Site", "Associated disorder", "Management"],
@@ -118,6 +120,7 @@ BRICK = {
         },
         {
             "slug": "hemorrhagic_lesions",
+            "images": {"Retiform purpura": "pic_img/msk-59-031.jpg"},
             "title": "Hemorrhagic Lesions by Size and Shape",
             "subtitle": "Match each hemorrhagic lesion to its size, mechanism and example causes",
             "categories": ["Size or shape", "Mechanism", "Example causes"],

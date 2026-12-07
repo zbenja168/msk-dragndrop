@@ -28,6 +28,7 @@ BRICK = {
         },
         {
             "slug": "warts_and_molluscum",
+            "images": {"Molluscum contagiosum": "pic_img/msk-57-010.jpg"},
             "title": "Warts vs Molluscum",
             "subtitle": "Match each lesion to its common name, cause and key feature",
             "categories": ["Common name", "Cause", "Key feature"],
@@ -61,6 +62,7 @@ BRICK = {
         },
         {
             "slug": "no_vaccine_exanthems",
+            "images": {"Erythema infectiosum": "pic_img/msk-57-016.jpg"},
             "title": "Childhood Exanthems Without a Vaccine",
             "subtitle": "Match each illness to its cause, typical patient, rash and complication",
             "categories": ["Cause", "Typical patient", "Rash", "Complication"],
@@ -93,6 +95,7 @@ BRICK = {
         },
         {
             "slug": "vaccine_preventable",
+            "images": {"Measles": "pic_img/msk-57-026.jpg", "Mpox": "pic_img/msk-57-031.jpg"},
             "title": "Vaccine-Preventable Viral Skin Disease",
             "subtitle": "Match each illness to its contagion, clue, timing and serious complication",
             "categories": ["Contagion", "Clue", "Timing", "Serious complication"],
